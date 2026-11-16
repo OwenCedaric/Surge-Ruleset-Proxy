@@ -9,6 +9,7 @@
 ^https?://prompt\.ceda\.is/api/ header-add Authorization "Bearer {{{Auth}}}"
 ^https?://ozon\.ceda\.is/ header-add Authorization "Bearer {{{Auth}}}"
 ^https?://corpus\.ceda\.is/ header-add Authorization "Bearer {{{Auth}}}"
+^https?://go\.ceda\.is/(admin|api) header-add Authorization "Bearer {{{Auth}}}"
 
 [MITM]
-hostname = %APPEND% nanobase.ceda.is, image.ceda.is, prompt.ceda.is, ozon.ceda.is, corpus.ceda.is
+hostname = %APPEND% nanobase.ceda.is, image.ceda.is, prompt.ceda.is, ozon.ceda.is, corpus.ceda.is, go.ceda.is

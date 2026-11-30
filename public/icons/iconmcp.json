@@ -1,0 +1,53 @@
+{
+  "name": "IconMCP Surge",
+  "description": "A Surge Iconset based on IconMCP.",
+  "theme_color": "#939597",
+  "icon_size": "108x108",
+  "icons": [
+    {
+      "id": "AutoProxy",
+      "name": "AutoProxy",
+      "url": "https://fleet.ceda.is/icons/iconmcp/autoproxy.png"
+    },
+    {
+      "id": "Proxy",
+      "name": "Proxy",
+      "url": "https://fleet.ceda.is/icons/iconmcp/send-ins.png"
+    },
+    {
+      "id": "Server",
+      "name": "Server",
+      "url": "https://fleet.ceda.is/icons/iconmcp/server.png"
+    },
+    {
+      "id": "AI",
+      "name": "AI",
+      "url": "https://fleet.ceda.is/icons/iconmcp/ai.png"
+    },
+    {
+      "id": "Streaming",
+      "name": "Streaming",
+      "url": "https://fleet.ceda.is/icons/iconmcp/streaming.png"
+    },
+    {
+      "id": "Apple",
+      "name": "Apple",
+      "url": "https://fleet.ceda.is/icons/iconmcp/apple.png"
+    },
+    {
+      "id": "Speedtest",
+      "name": "Speedtest",
+      "url": "https://fleet.ceda.is/icons/iconmcp/speedtest.png"
+    },
+    {
+      "id": "CDN",
+      "name": "CDN",
+      "url": "https://fleet.ceda.is/icons/iconmcp/cdn.png"
+    },
+    {
+      "id": "Download",
+      "name": "Download",
+      "url": "https://fleet.ceda.is/icons/iconmcp/download.png"
+    }
+  ]
+}

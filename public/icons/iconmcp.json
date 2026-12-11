@@ -48,6 +48,11 @@
       "id": "Download",
       "name": "Download",
       "url": "https://fleet.ceda.is/icons/iconmcp/download.png"
+    },
+    {
+      "id": "Residential",
+      "name": "Residential",
+      "url": "https://fleet.ceda.is/icons/iconmcp/house-shield.png"
     }
   ]
 }

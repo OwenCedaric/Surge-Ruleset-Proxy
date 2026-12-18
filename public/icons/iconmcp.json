@@ -53,6 +53,11 @@
       "id": "Residential",
       "name": "Residential",
       "url": "https://fleet.ceda.is/icons/iconmcp/house-shield.png"
+    },
+    {
+      "id": "UR_ATT_Sub",
+      "name": "UR_ATT_Sub",
+      "url": "https://fleet.ceda.is/icons/iconmcp/cloud-sync.png"
     }
   ]
 }
